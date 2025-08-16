@@ -1,0 +1,15 @@
+[package]
+name = "aptosbuild"
+version = "1.0.0"
+authors = []
+
+[addresses]
+SendMessage='0x8498217670b158e654b030bd25588b918662a15d9e30c64937baf22062d07276'
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
